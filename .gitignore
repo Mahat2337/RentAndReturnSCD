@@ -1,0 +1,6 @@
+*.class
+*.dat
+/bin/
+/.settings/
+/.project
+/.classpath
